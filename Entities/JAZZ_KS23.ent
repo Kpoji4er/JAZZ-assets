@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_KS23">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_KS23_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_KS23_Mesh.mtl" />
+			<bsphere value="19.988,0.000,-4.877,52.553" />
+			<box min="-32.012,-2.622,-14.337" max="71.988,2.622,4.583" />
+			</lod>
+		<attach name="Barrel" spot_pos="0.000,0.000,0.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Conversion" spot_pos="0.000,0.000,0.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Hand_l_grip" spot_pos="23.000,0.000,1.500" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Handguard" spot_pos="0.000,0.000,0.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Magazine" spot_pos="0.000,0.000,0.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Muzzle" spot_pos="71.896,0.000,1.555" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Muzzletip" spot_pos="71.896,0.000,1.555" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Scope" spot_pos="12.000,0.000,10.500" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Shell" spot_pos="9.000,-2.500,7.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Stock" spot_pos="0.000,0.000,0.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Trigger" spot_pos="0.000,0.000,0.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+	</mesh_description>
+</entity>

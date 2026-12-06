@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_F2000">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_F2000_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_F2000_Mesh.mtl" />
+			<bsphere value="-0.491,-0.404,4.492,35.782" />
+			<box min="-35.845,-4.177,-4.990" max="34.863,3.369,13.973" />
+			</lod>
+		<attach name="Hand_l_grip" spot_pos="15.000,0.000,0.924" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Magazine" spot_pos="0.000,0.000,0.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Mount" spot_pos="0.000,0.000,0.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Scope" spot_pos="0.000,0.000,0.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Trigger" spot_pos="0.000,0.000,0.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+	</mesh_description>
+</entity>

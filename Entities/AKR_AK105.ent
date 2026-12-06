@@ -12,7 +12,7 @@
 			</lod>
 		<attach name="Bipod" spot_pos="38.660,0.000,5.409" spot_rot="0.000000,0.000000,1.000000,0.0000" />
 		<attach name="General" spot_pos="5.010,-0.109,5.247" spot_rot="0.000000,0.000000,1.000000,0.0000" />
-		<attach name="Hand_l_grip" spot_pos="27.918,0.000,4.064" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Hand_l_grip" spot_pos="27.918,0.000,3.456" spot_rot="0.000000,0.000000,1.000000,0.0000" />
 		<attach name="Handguard" spot_pos="27.918,-0.141,6.879" spot_rot="0.000000,0.000000,1.000000,0.0000" />
 		<attach name="Magazine" spot_pos="12.384,0.000,4.804" spot_rot="0.000000,0.000000,1.000000,0.0000" />
 		<attach name="Mount" spot_pos="4.761,0.417,4.820" spot_rot="0.000000,0.000000,1.000000,0.0000" />

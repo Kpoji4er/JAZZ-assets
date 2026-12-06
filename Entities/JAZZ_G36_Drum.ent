@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_G36_Drum">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_G36_Drum_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_G36_Drum_Mesh.mtl" />
+			<bsphere value="4.467,-0.182,5.678,12.310" />
+			<box min="0.351,-12.166,0.845" max="8.583,11.802,10.511" />
+			</lod>
+	</mesh_description>
+</entity>

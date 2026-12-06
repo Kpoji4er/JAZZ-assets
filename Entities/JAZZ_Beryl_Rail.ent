@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_Beryl_Rail">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_Beryl_Rail_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_Beryl_Rail_Mesh.mtl" />
+			<bsphere value="6.893,-0.258,11.238,13.494" />
+			<box min="-6.434,-2.464,8.785" max="20.219,1.947,13.691" />
+			</lod>
+	</mesh_description>
+</entity>

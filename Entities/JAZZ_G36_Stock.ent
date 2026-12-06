@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_G36_Stock">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_G36_Stock_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_G36_Stock_Mesh.mtl" />
+			<bsphere value="-26.259,-0.650,6.731,15.930" />
+			<box min="-39.884,-2.387,-1.502" max="-12.634,1.087,14.964" />
+			</lod>
+	</mesh_description>
+</entity>

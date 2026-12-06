@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_G36_Optic">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_G36_Optic_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_G36_Optic_Mesh.mtl" />
+			<bsphere value="5.409,-0.108,19.380,17.814" />
+			<box min="-11.779,-3.312,14.958" max="22.597,3.097,23.803" />
+			</lod>
+	</mesh_description>
+</entity>

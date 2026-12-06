@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_Panzerfaust3_Round">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_Panzerfaust3_Round_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_Panzerfaust3_Round_Mesh.mtl" />
+			<bsphere value="37.271,1.433,13.419,32.314" />
+			<box min="5.103,-4.113,7.890" max="69.440,6.979,18.947" />
+			</lod>
+	</mesh_description>
+</entity>

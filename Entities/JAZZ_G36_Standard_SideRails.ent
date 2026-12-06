@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_G36_Standard_SideRails">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_G36_Standard_SideRails_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_G36_Standard_SideRails_Mesh.mtl" />
+			<bsphere value="36.430,-0.053,10.318,5.408" />
+			<box min="31.934,-3.270,9.150" max="40.926,3.163,11.487" />
+			</lod>
+	</mesh_description>
+</entity>

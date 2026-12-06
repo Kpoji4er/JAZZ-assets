@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_Beryl_Bipod">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_Beryl_Bipod_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_Beryl_Bipod_Mesh.mtl" />
+			<bsphere value="39.030,1.205,-0.437,14.981" />
+			<box min="38.265,-9.850,-10.883" max="39.794,12.259,10.008" />
+			</lod>
+	</mesh_description>
+</entity>

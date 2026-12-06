@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_SIG_Standard_Bipod">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_SIG_Standard_Bipod_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_SIG_Standard_Bipod_Mesh.mtl" />
+			<bsphere value="37.992,0.038,5.761,15.256" />
+			<box min="22.874,-2.632,4.493" max="53.110,2.709,7.030" />
+			</lod>
+	</mesh_description>
+</entity>

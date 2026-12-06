@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_R870Tactical">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_R870Tactical_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_R870Tactical_Mesh.mtl" />
+			<bsphere value="18.162,0.789,1.934,50.621" />
+			<box min="-31.843,-2.715,-8.039" max="68.166,4.293,11.906" />
+			</lod>
+		<attach name="Barrel" spot_pos="0.000,0.000,0.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Conversion" spot_pos="0.000,0.000,0.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Hand_l_grip" spot_pos="23.000,0.000,1.500" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Handguard" spot_pos="0.000,0.000,0.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Magazine" spot_pos="0.000,0.000,0.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Muzzle" spot_pos="68.068,0.000,8.378" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Muzzletip" spot_pos="68.068,0.000,8.378" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Scope" spot_pos="12.000,0.000,10.500" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Shell" spot_pos="9.000,-2.500,7.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Stock" spot_pos="0.000,0.000,0.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Trigger" spot_pos="0.000,0.000,0.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+	</mesh_description>
+</entity>

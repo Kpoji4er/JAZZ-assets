@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_RPG22">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_RPG22_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_RPG22_Mesh.mtl" />
+			<bsphere value="-3.480,0.000,-5.560,36.704" />
+			<box min="-39.762,-3.893,-11.593" max="32.802,3.893,0.473" />
+			</lod>
+		<attach name="Hand_l_grip" spot_pos="23.000,0.000,-1.500" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Muzzle" spot_pos="32.657,0.000,-6.223" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Muzzletip" spot_pos="32.657,0.000,-6.223" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Shell" spot_pos="10.000,0.000,8.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Trigger" spot_pos="0.000,0.000,0.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+	</mesh_description>
+</entity>

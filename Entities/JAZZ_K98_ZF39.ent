@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_K98_ZF39">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_K98_ZF39_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_K98_ZF39_Mesh.mtl" />
+			<bsphere value="25.126,0.582,10.181,13.958" />
+			<box min="11.387,-2.596,6.670" max="38.865,3.761,13.692" />
+			</lod>
+	</mesh_description>
+</entity>

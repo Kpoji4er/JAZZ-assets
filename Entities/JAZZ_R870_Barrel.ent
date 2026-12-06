@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_R870_Barrel">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_R870_Barrel_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_R870_Barrel_Mesh.mtl" />
+			<bsphere value="41.947,-0.002,4.686,24.898" />
+			<box min="17.188,-1.617,1.144" max="66.706,1.612,8.229" />
+			</lod>
+		<attach name="Muzzle" spot_pos="66.706,-0.001,5.991" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Muzzletip" spot_pos="66.706,-0.001,5.991" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+	</mesh_description>
+</entity>

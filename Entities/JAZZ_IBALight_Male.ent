@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_IBALight_Male">
+	<inherit entity="Male" mesh_ref="mesh" />
+	<state id="_mesh">
+		<mesh_ref ref="mesh" />
+	</state>
+	<mesh_description id="mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_IBALight_Male_mesh.m.hgm" />
+			<material file="Materials/JAZZ_IBALight_Male_mesh.mtl" />
+			<bsphere value="1.035,0.042,131.021,38.042" />
+			<box min="-19.947,-25.413,101.040" max="22.018,25.497,161.002" />
+			</lod>
+	</mesh_description>
+</entity>

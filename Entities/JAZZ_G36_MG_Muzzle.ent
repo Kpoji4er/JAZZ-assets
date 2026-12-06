@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_G36_MG_Muzzle">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_G36_MG_Muzzle_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_G36_MG_Muzzle_Mesh.mtl" />
+			<bsphere value="57.409,-0.063,10.639,2.899" />
+			<box min="54.693,-1.064,9.626" max="60.125,0.938,11.652" />
+			</lod>
+	</mesh_description>
+</entity>

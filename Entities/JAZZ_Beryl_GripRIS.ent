@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_Beryl_GripRIS">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_Beryl_GripRIS_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_Beryl_GripRIS_Mesh.mtl" />
+			<bsphere value="31.927,0.710,1.853,4.718" />
+			<box min="30.134,-1.313,-2.322" max="33.720,2.733,6.028" />
+			</lod>
+	</mesh_description>
+</entity>

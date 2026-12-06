@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_MP5_StockRetracted">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_MP5_StockRetracted_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_MP5_StockRetracted_Mesh.mtl" />
+			<bsphere value="-3.304,-0.132,4.333,14.059" />
+			<box min="-15.216,-2.108,-3.520" max="8.607,1.843,12.185" />
+			</lod>
+	</mesh_description>
+</entity>

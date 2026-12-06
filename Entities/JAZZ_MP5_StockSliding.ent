@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_MP5_StockSliding">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_MP5_StockSliding_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_MP5_StockSliding_Mesh.mtl" />
+			<bsphere value="-16.577,-0.132,4.333,14.059" />
+			<box min="-28.489,-2.108,-3.520" max="-4.666,1.843,12.185" />
+			</lod>
+	</mesh_description>
+</entity>

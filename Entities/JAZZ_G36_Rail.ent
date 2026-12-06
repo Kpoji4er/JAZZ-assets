@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_G36_Rail">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_G36_Rail_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_G36_Rail_Mesh.mtl" />
+			<bsphere value="5.314,-0.040,17.187,17.507" />
+			<box min="-12.019,-1.250,14.940" max="22.648,1.170,19.435" />
+			</lod>
+	</mesh_description>
+</entity>

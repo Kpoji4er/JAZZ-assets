@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_MP5_Magazine50">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_MP5_Magazine50_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_MP5_Magazine50_Mesh.mtl" />
+			<bsphere value="11.458,0.000,-1.247,9.358" />
+			<box min="7.367,-5.292,-9.946" max="15.549,5.292,7.453" />
+			</lod>
+	</mesh_description>
+</entity>

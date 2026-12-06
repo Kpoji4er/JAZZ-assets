@@ -9,7 +9,7 @@
 			<mesh file="Meshes/JAZZ_PASGT_Male_mesh.m.hgm" />
 			<material file="Materials/JAZZ_PASGT_Male_mesh.mtl" />
 			<bsphere value="2.441,-0.148,132.000,39.111" />
-			<box min="-19.004,-25.455,99.500" max="23.886,25.160,164.500" />
+			<box min="-19.005,-25.455,99.500" max="23.886,25.160,164.500" />
 			</lod>
 	</mesh_description>
 </entity>

@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_G36_MG">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_G36_MG_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_G36_MG_Mesh.mtl" />
+			<bsphere value="19.022,-0.100,6.228,36.028" />
+			<box min="-16.643,-3.652,-3.779" max="54.687,3.452,16.236" />
+			</lod>
+		<attach name="Barrel" spot_pos="0.000,0.000,0.000" />
+		<attach name="Hand_l_grip" spot_pos="23.000,0.000,7.991" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Magazine" spot_pos="0.000,0.000,0.000" />
+		<attach name="Mount" spot_pos="0.000,0.000,0.000" />
+		<attach name="Muzzle" spot_pos="0.000,0.000,0.000" />
+		<attach name="Muzzletip" spot_pos="54.637,-0.060,10.600" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Rail" spot_pos="0.000,0.000,0.000" />
+		<attach name="Scope" spot_pos="7.000,0.000,19.500" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Side" spot_pos="36.000,3.300,10.300" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Stock" spot_pos="0.000,0.000,0.000" />
+		<attach name="Trigger" spot_pos="0.000,0.000,0.000" />
+		<attach name="Under" spot_pos="35.000,0.000,7.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+	</mesh_description>
+</entity>

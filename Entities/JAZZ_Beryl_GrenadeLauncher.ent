@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_Beryl_GrenadeLauncher">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_Beryl_GrenadeLauncher_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_Beryl_GrenadeLauncher_Mesh.mtl" />
+			<bsphere value="41.416,1.336,1.739,21.398" />
+			<box min="21.326,-1.531,-8.870" max="61.507,4.202,12.348" />
+			</lod>
+	<attach name="Muzzle" spot_pos="61.507,1.754,3.558" spot_rot="0.000000,0.000000,1.000000,0.0000" /></mesh_description>
+</entity>

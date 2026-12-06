@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_F2000_Optic">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_F2000_Optic_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_F2000_Optic_Mesh.mtl" />
+			<bsphere value="3.884,-0.104,14.979,15.547" />
+			<box min="-11.446,-2.145,11.367" max="19.213,1.938,18.590" />
+			</lod>
+	</mesh_description>
+</entity>

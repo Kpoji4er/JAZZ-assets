@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_K98_ModernScope">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_K98_ModernScope_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_K98_ModernScope_Mesh.mtl" />
+			<bsphere value="16.861,1.087,13.114,9.516" />
+			<box min="7.489,-1.875,9.987" max="26.232,4.050,16.240" />
+			</lod>
+	</mesh_description>
+</entity>

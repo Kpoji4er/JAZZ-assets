@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_PoliceVest_Male">
+	<inherit entity="Male" mesh_ref="mesh" />
+	<state id="_mesh">
+		<mesh_ref ref="mesh" />
+	</state>
+	<mesh_description id="mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_PoliceVest_Male_mesh.m.hgm" />
+			<material file="Materials/JAZZ_PoliceVest_Male_mesh.mtl" />
+			<bsphere value="1.004,-0.001,129.502,36.880" />
+			<box min="-19.993,-25.437,101.023" max="22.000,25.434,157.980" />
+			</lod>
+	</mesh_description>
+</entity>

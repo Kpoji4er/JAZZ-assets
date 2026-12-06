@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_MG4">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_MG4_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_MG4_Mesh.mtl" />
+			<bsphere value="13.501,-0.081,5.755,52.222" />
+			<box min="-38.000,-16.955,-7.139" max="65.001,16.793,18.650" />
+			</lod>
+		<attach name="Hand_l_grip" spot_pos="27.000,0.000,-2.500" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Magazine" spot_pos="0.000,0.000,0.000" />
+		<attach name="Muzzle" spot_pos="65.001,-0.072,11.322" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Muzzletip" spot_pos="65.001,-0.072,11.322" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Scope" spot_pos="0.000,0.000,0.000" />
+		<attach name="Shell" spot_pos="4.000,-3.000,5.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Trigger" spot_pos="0.000,0.000,0.000" />
+	</mesh_description>
+</entity>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_G3_Sniper_Muzzle">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_G3_Sniper_Muzzle_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_G3_Sniper_Muzzle_Mesh.mtl" />
+			<bsphere value="66.195,0.015,10.516,2.909" />
+			<box min="63.393,-0.888,9.614" max="68.998,0.918,11.418" />
+			</lod>
+	</mesh_description>
+</entity>

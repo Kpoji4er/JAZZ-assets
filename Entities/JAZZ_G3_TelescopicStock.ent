@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_G3_TelescopicStock">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_G3_TelescopicStock_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_G3_TelescopicStock_Mesh.mtl" />
+			<bsphere value="-19.073,-0.080,7.975,16.712" />
+			<box min="-35.262,-3.002,1.414" max="-2.883,2.843,14.537" />
+			</lod>
+	</mesh_description>
+</entity>

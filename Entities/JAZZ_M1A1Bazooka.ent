@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_M1A1Bazooka">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_M1A1Bazooka_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_M1A1Bazooka_Mesh.mtl" />
+			<bsphere value="-15.000,0.000,1.592,69.140" />
+			<box min="-83.500,-5.039,-8.990" max="53.500,5.039,12.174" />
+			</lod>
+		<attach name="Hand_l_grip" spot_pos="23.000,0.000,-1.500" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Muzzle" spot_pos="53.473,0.452,6.531" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Muzzletip" spot_pos="53.473,0.452,6.531" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Shell" spot_pos="10.000,0.000,8.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Trigger" spot_pos="0.000,0.000,0.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+	</mesh_description>
+</entity>

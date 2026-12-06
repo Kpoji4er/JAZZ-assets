@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_R870_PistolStock">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_R870_PistolStock_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_R870_PistolStock_Mesh.mtl" />
+			<bsphere value="-8.887,-0.003,0.978,7.694" />
+			<box min="-15.924,-2.283,-4.012" max="-1.849,2.277,5.968" />
+			</lod>
+	</mesh_description>
+</entity>

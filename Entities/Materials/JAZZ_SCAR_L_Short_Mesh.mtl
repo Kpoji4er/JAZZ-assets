@@ -27,7 +27,7 @@
 		<Property AnimationFramesX="1" />
 		<Property AnimationFramesY="1" />
 		<Property AnimationTime="0" />
-		<Property StretchFactor1="4.006562" />
+		<Property StretchFactor1="4.097914" />
 		<Property StretchFactor2="1.000000" />
 		<Property TerrainDistortedMesh="0" />
 		<Property Deposition="0" />
@@ -180,7 +180,7 @@
 		<Property AnimationFramesX="1" />
 		<Property AnimationFramesY="1" />
 		<Property AnimationTime="0" />
-		<Property StretchFactor1="0.958629" />
+		<Property StretchFactor1="0.980486" />
 		<Property StretchFactor2="1.000000" />
 		<Property TerrainDistortedMesh="0" />
 		<Property Deposition="0" />

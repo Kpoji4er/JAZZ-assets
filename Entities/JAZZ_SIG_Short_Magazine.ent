@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_SIG_Short_Magazine">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_SIG_Short_Magazine_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_SIG_Short_Magazine_Mesh.mtl" />
+			<bsphere value="15.604,-0.008,-0.316,9.864" />
+			<box min="10.653,-1.669,-9.062" max="20.554,1.653,8.431" />
+			</lod>
+	</mesh_description>
+</entity>

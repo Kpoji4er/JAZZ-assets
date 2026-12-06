@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_MP5_StockFixed">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_MP5_StockFixed_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_MP5_StockFixed_Mesh.mtl" />
+			<bsphere value="-21.094,0.119,4.868,15.577" />
+			<box min="-34.939,-1.562,-2.451" max="-7.249,1.799,12.187" />
+			</lod>
+	</mesh_description>
+</entity>

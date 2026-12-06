@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_R870_Handguard">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_R870_Handguard_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_R870_Handguard_Mesh.mtl" />
+			<bsphere value="29.220,-0.008,3.841,19.635" />
+			<box min="9.868,-2.032,0.636" max="48.572,2.016,7.047" />
+			</lod>
+	</mesh_description>
+</entity>

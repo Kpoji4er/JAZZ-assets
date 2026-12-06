@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_K98_Modern">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_K98_Modern_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_K98_Modern_Mesh.mtl" />
+			<bsphere value="24.671,2.236,1.957,53.184" />
+			<box min="-28.066,-1.489,-7.947" max="77.409,5.961,11.860" />
+			</lod>
+		<attach name="Conversion" spot_pos="0.000,0.000,0.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Hand_l_grip" spot_pos="37.000,1.086,4.500" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Muzzle" spot_pos="77.405,1.086,7.715" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Muzzletip" spot_pos="77.405,1.086,7.715" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Scope" spot_pos="16.000,1.086,10.200" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Shell" spot_pos="19.000,3.000,7.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Trigger" spot_pos="6.500,1.086,0.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+	</mesh_description>
+</entity>

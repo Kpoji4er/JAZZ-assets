@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_Beryl_StockTelescopic">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_Beryl_StockTelescopic_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_Beryl_StockTelescopic_Mesh.mtl" />
+			<bsphere value="-13.204,-0.574,2.966,12.762" />
+			<box min="-24.268,-2.609,-3.669" max="-2.139,1.460,9.600" />
+			</lod>
+	</mesh_description>
+</entity>

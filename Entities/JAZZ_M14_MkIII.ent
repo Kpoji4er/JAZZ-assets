@@ -13,7 +13,7 @@
 		<attach name="Barrel" spot_pos="50.000,0.000,0.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
 		<attach name="Bipod" spot_pos="46.000,0.000,2.700" spot_rot="0.000000,0.000000,1.000000,0.0000" />
 		<attach name="General" spot_pos="18.000,0.000,11.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
-		<attach name="Hand_l_grip" spot_pos="32.000,0.000,3.022" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Hand_l_grip" spot_pos="32.000,0.000,5.522" spot_rot="0.000000,0.000000,1.000000,0.0000" />
 		<attach name="Magazine" spot_pos="19.000,0.000,3.500" spot_rot="0.000000,0.000000,1.000000,0.0000" />
 		<attach name="Mount" spot_pos="18.000,0.000,11.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
 		<attach name="Mountside" spot_pos="32.000,-2.600,6.500" spot_rot="0.000000,0.000000,1.000000,0.0000" />

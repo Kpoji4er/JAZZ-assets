@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_Beryl_GripMini">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_Beryl_GripMini_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_Beryl_GripMini_Mesh.mtl" />
+			<bsphere value="28.726,0.811,1.594,6.363" />
+			<box min="23.706,-0.333,-2.903" max="33.745,1.955,6.092" />
+			</lod>
+	</mesh_description>
+</entity>

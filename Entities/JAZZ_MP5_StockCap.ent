@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_MP5_StockCap">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_MP5_StockCap_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_MP5_StockCap_Mesh.mtl" />
+			<bsphere value="-10.185,0.000,8.356,3.995" />
+			<box min="-11.283,-1.621,4.524" max="-9.087,1.621,12.187" />
+			</lod>
+	</mesh_description>
+</entity>

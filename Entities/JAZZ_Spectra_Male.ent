@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_Spectra_Male">
+	<inherit entity="Male" mesh_ref="mesh" />
+	<state id="_mesh">
+		<mesh_ref ref="mesh" />
+	</state>
+	<mesh_description id="mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_Spectra_Male_mesh.m.hgm" />
+			<material file="Materials/JAZZ_Spectra_Male_mesh.mtl" />
+			<bsphere value="1.005,-0.004,131.000,36.539" />
+			<box min="-21.995,-27.004,101.000" max="24.005,26.996,161.000" />
+			</lod>
+	</mesh_description>
+</entity>

@@ -12,7 +12,7 @@
 			</lod>
 		<attach name="Barrel" spot_pos="16.769,0.000,7.046" spot_rot="0.000000,0.000000,1.000000,0.0000" />
 		<attach name="Gassblock" spot_pos="16.769,0.000,7.046" spot_rot="0.000000,0.000000,1.000000,0.0000" />
-		<attach name="Hand_l_grip" spot_pos="34.436,-0.066,6.963" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Hand_l_grip" spot_pos="34.436,-0.066,7.261" spot_rot="0.000000,0.000000,1.000000,0.0000" />
 		<attach name="Handgrip" spot_pos="-3.057,-0.004,-4.363" spot_rot="0.000000,0.000000,1.000000,0.0000" />
 		<attach name="Handguard" spot_pos="35.643,0.000,6.800" spot_rot="0.000000,0.000000,1.000000,0.0000" />
 		<attach name="Magazine" spot_pos="12.134,0.000,5.689" spot_rot="0.000000,0.000000,1.000000,0.0000" />

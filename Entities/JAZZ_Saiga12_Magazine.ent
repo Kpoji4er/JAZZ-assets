@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_Saiga12_Magazine">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_Saiga12_Magazine_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_Saiga12_Magazine_Mesh.mtl" />
+			<bsphere value="16.189,0.000,-5.176,13.572" />
+			<box min="8.192,-1.847,-17.704" max="24.185,1.847,7.353" />
+			</lod>
+	</mesh_description>
+</entity>

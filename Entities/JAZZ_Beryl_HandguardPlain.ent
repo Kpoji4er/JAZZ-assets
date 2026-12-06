@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_Beryl_HandguardPlain">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_Beryl_HandguardPlain_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_Beryl_HandguardPlain_Mesh.mtl" />
+			<bsphere value="29.424,1.060,9.162,9.018" />
+			<box min="21.164,-1.284,5.676" max="37.685,3.404,12.649" />
+			</lod>
+	</mesh_description>
+</entity>

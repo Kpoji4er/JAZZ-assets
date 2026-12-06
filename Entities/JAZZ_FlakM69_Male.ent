@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_FlakM69_Male">
+	<inherit entity="Male" mesh_ref="mesh" />
+	<state id="_mesh">
+		<mesh_ref ref="mesh" />
+	</state>
+	<mesh_description id="mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_FlakM69_Male_mesh.m.hgm" />
+			<material file="Materials/JAZZ_FlakM69_Male_mesh.mtl" />
+			<bsphere value="1.090,0.055,132.001,41.309" />
+			<box min="-22.405,-27.845,100.004" max="24.585,27.955,163.999" />
+			</lod>
+	</mesh_description>
+</entity>

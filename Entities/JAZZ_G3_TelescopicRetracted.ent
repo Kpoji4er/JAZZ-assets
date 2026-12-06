@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_G3_TelescopicRetracted">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_G3_TelescopicRetracted_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_G3_TelescopicRetracted_Mesh.mtl" />
+			<bsphere value="-1.595,-0.080,7.975,16.207" />
+			<box min="-17.262,-3.002,1.414" max="14.072,2.843,14.537" />
+			</lod>
+	</mesh_description>
+</entity>

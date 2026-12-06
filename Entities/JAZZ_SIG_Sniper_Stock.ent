@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_SIG_Sniper_Stock">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_SIG_Sniper_Stock_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_SIG_Sniper_Stock_Mesh.mtl" />
+			<bsphere value="-12.083,0.043,1.266,18.309" />
+			<box min="-28.227,-3.515,-9.397" max="4.062,3.600,11.929" />
+			</lod>
+	</mesh_description>
+</entity>

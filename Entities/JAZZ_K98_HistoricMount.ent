@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_K98_HistoricMount">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_K98_HistoricMount_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_K98_HistoricMount_Mesh.mtl" />
+			<bsphere value="26.817,-1.287,6.361,5.022" />
+			<box min="22.327,-2.385,4.032" max="31.307,-0.189,8.690" />
+			</lod>
+	</mesh_description>
+</entity>

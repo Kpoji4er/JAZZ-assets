@@ -12,7 +12,7 @@
 			</lod>
 		<attach name="Barrel" spot_pos="0.000,0.000,0.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
 		<attach name="General" spot_pos="9.000,0.000,10.500" spot_rot="0.000000,0.000000,1.000000,0.0000" />
-		<attach name="Hand_l_grip" spot_pos="29.000,0.000,2.500" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Hand_l_grip" spot_pos="29.000,0.000,6.624" spot_rot="0.000000,0.000000,1.000000,0.0000" />
 		<attach name="Magazine" spot_pos="0.000,0.000,0.000" spot_rot="0.000000,0.000000,1.000000,0.0000" />
 		<attach name="Mount" spot_pos="9.000,0.000,10.500" spot_rot="0.000000,0.000000,1.000000,0.0000" />
 		<attach name="Muzzle" spot_pos="63.584,0.000,6.887" spot_rot="0.000000,0.000000,1.000000,0.0000" />

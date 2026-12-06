@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JazzHat_PASGT">
+	<state id="idle">
+		<mesh_ref ref="mesh" />
+	</state>
+	<mesh_description id="mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JazzHat_PASGT_mesh.m.hgm" />
+			<material file="Materials/JazzHat_PASGT_mesh.mtl" />
+			<bsphere value="3.000,0.000,12.500,17.552" />
+			<box min="-12.500,-13.250,3.000" max="18.500,13.250,22.000" />
+			</lod>
+	</mesh_description>
+</entity>

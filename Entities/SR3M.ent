@@ -11,7 +11,7 @@
 			<box min="-5.898,-2.272,-8.668" max="37.211,4.449,12.479" />
 			</lod>
 		<attach name="Barrel" spot_pos="41.350,0.000,6.720" spot_rot="0.000000,0.000000,1.000000,0.0000" />
-		<attach name="Hand_l_grip" spot_pos="24.400,0.000,4.400" spot_rot="0.000000,0.000000,1.000000,0.0000" />
+		<attach name="Hand_l_grip" spot_pos="24.400,0.000,5.518" spot_rot="0.000000,0.000000,1.000000,0.0000" />
 		<attach name="Handguard" spot_pos="16.400,0.000,6.720" spot_rot="0.000000,0.000000,1.000000,0.0000" />
 		<attach name="Magazine" spot_pos="12.720,0.000,4.000" />
 		<attach name="Muzzle" spot_pos="36.800,0.000,6.720" spot_rot="0.000000,0.000000,1.000000,0.0000" />

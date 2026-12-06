@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entity path="" name="JAZZ_Beryl_Magazine">
+	<state id="idle">
+		<mesh_ref ref="Mesh" />
+	</state>
+	<mesh_description id="Mesh">
+		<lod idx="0" distance="0">
+			<mesh file="Meshes/JAZZ_Beryl_Magazine_Mesh.m.hgm" />
+			<material file="Materials/JAZZ_Beryl_Magazine_Mesh.mtl" />
+			<bsphere value="16.941,0.473,-1.260,11.569" />
+			<box min="10.353,-0.863,-11.194" max="23.530,1.809,8.673" />
+			</lod>
+	</mesh_description>
+</entity>

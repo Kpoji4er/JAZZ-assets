@@ -16,4 +16,5 @@ jobs:
     uses: Kpoji4er/JAZZ/.github/workflows/publish-playable-zip.yml@main
     with:
       package_dirname: jazz_assets
+      # Base name: large archives are published as independently extractable -partNN.zip files.
       artifact_name: jazz_assets-playable.zip
